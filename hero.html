@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teste de hero</title>
+</head>
+<style>
+    body{
+        background-color:black;
+        font-family:arial;
+    }
+
+    button{
+        background-color:gray;
+        color:black;
+        border-radius:10px;
+        width:400px;
+        padding:10px;
+        font-size:20px;
+    }
+
+    @media(max-width:600px){
+        button{
+            width:180px;
+        }
+    }
+
+    .container-button{
+        display:flex;
+        justify-content:center;
+        flex-direction:column;
+        align-items:center;
+        gap:5px;
+        margin:10px;
+    }
+
+    img{
+        width:100px;
+        height:100px;
+        border-radius:100%;
+        box-shadow:0 5px 15px white;
+        margin:10px auto 0px;
+    }
+
+    @media(max-width:600px){
+        img{
+            width:80px;
+            height:80px;
+            margin:10px auto 10px;
+        }
+    }
+
+    .container-img{
+        display:flex;
+        justify-content:center;
+    }
+
+    h1{
+        color:white;
+        font-size:35px;
+        text-align:center;
+    }
+
+    @media(max-width:600px){
+        h1{
+            font-size:23px;
+            margin:10px auto 20px;
+        }
+    }
+
+    h2{
+        color:white;
+        font-size:20px;
+        text-align:center;
+        margin:-15px auto 0px;
+    }
+
+    @media(max-width:600px){
+        h2{
+            font-size:13px;
+        }
+    }
+</style>
+<body>
+    <div class="container-img">
+    <img src="foto3.jpg">
+    </div>
+    <h1>Vitor Sites</h1>
+    <h2>Criação de sites profissionais para negocios!</h2>
+    <div class="container-button">
+        <button>Whatsapp</button>
+        <button>Produtos</button>
+        <button>Site</button>
+    </div>
+</body>
+</html>
